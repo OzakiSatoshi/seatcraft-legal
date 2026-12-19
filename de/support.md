@@ -91,6 +91,11 @@ den Tag in zwei Tags auf.
 Bitte schreib an **ozaki@shikumill.com**. Funktionswünsche werden gelesen und für
 künftige Updates berücksichtigt.
 
+## Kostenlose Hilfen für den Unterricht
+
+- [Sitzplan-Generator: Plätze auslosen](https://shikumill.com/seatcraft/de/sitzplan-generator/)
+- [Leere Sitzplan-Vorlagen (PDF, Word, Excel)](https://shikumill.com/seatcraft/de/sitzplan-vorlage/)
+
 ---
 
 <small>Shikumill LLC (Unternehmensnummer 7120003031759) / Osaka Ekimae Dai-3 Bldg. 29F,

@@ -86,6 +86,11 @@ behaviors, split the tag in two.
 Please write to **ozaki@shikumill.com**. Feature requests are read and considered for
 future updates.
 
+## Free classroom tools in your browser
+
+- [Random seating chart generator](https://shikumill.com/seatcraft/en/random-seating-chart-generator/)
+- [Printable seating chart templates (PDF)](https://shikumill.com/seatcraft/en/guide/seating-chart-template)
+
 ---
 
 <small>Shikumill LLC (corporate number 7120003031759) / Osaka Ekimae Dai-3 Bldg. 29F,

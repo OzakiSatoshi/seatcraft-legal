@@ -89,6 +89,11 @@ exclusivas. Se você precisar dos dois comportamentos, divida a tag em duas.
 Escreva para **ozaki@shikumill.com**. As sugestões de recursos são lidas e consideradas
 para futuras atualizações.
 
+## Ferramentas gratuitas no navegador
+
+- [Espelho de classe por sorteio](https://shikumill.com/seatcraft/pt/espelho-de-classe/)
+- [Mapa de sala para imprimir (PDF)](https://shikumill.com/seatcraft/pt/mapa-de-sala-para-imprimir/)
+
 ---
 
 <small>Shikumill LLC (número corporativo 7120003031759) / Osaka Ekimae Dai-3 Bldg. 29F,

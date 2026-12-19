@@ -92,6 +92,10 @@ mantiene como excluyentes. Si necesitas ambos comportamientos, divide la etiquet
 Escríbenos a **ozaki@shikumill.com**. Leemos las sugerencias de funciones y las tenemos
 en cuenta para futuras actualizaciones.
 
+## Herramienta gratuita en el navegador
+
+- [Sorteo de asientos](https://shikumill.com/seatcraft/es/sorteo-de-asientos/)
+
 ---
 
 <small>Shikumill LLC (número de sociedad 7120003031759) / Osaka Ekimae Dai-3 Bldg. 29F,

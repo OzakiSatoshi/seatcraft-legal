@@ -94,6 +94,11 @@ l’étiquette en deux.
 Écrivez à **ozaki@shikumill.com**. Les suggestions de fonctions sont lues et étudiées pour
 les prochaines mises à jour.
 
+## Outils gratuits dans le navigateur
+
+- [Plan de classe aléatoire](https://shikumill.com/seatcraft/fr/plan-de-classe-aleatoire/)
+- [Plan de classe vierge à imprimer (PDF)](https://shikumill.com/seatcraft/fr/plan-de-classe-vierge/)
+
 ---
 
 <small>Shikumill LLC (numéro d’entreprise 7120003031759) / Osaka Ekimae Dai-3 Bldg. 29F,

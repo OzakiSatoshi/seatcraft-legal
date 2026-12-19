@@ -82,6 +82,11 @@ PDF 출력에서 **A3**를 고르거나, 좌석표 한 장을 여러 장에 나�
 **ozaki@shikumill.com**으로 보내 주세요. 기능 요청은 모두 읽고 앞으로의 업데이트에
 참고합니다.
 
+## 브라우저에서 쓰는 무료 도구
+
+- [자리뽑기: 랜덤 자리 바꾸기](https://shikumill.com/seatcraft/ko/jari-ppopgi/)
+- [교실 자리배치도 양식 (PDF·워드·엑셀)](https://shikumill.com/seatcraft/ko/jwaseokpyo-yangsik/)
+
 ---
 
 <small>합동회사 시쿠밀 Shikumill LLC (법인번호 7120003031759) / 일본 오사카부 오사카시
